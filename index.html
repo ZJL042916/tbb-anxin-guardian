@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>企銀安芯守護者｜臺灣企銀 AI 聯防防詐系統</title>
+  <title>企銀安芯守護者｜臺灣企銀 AI 聯防防詐系統（決賽微調頂尖版）</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
@@ -11,15 +11,16 @@
   <header class="navbar">
     <div class="container nav-inner">
       <div class="brand">
-        <span class="brand-badge">臺灣企銀 AI 金融科技創新競賽</span>
+        <span class="brand-badge">臺灣企銀 AI 金融科技創新競賽 × Coding101</span>
         <h1>企銀安芯守護者</h1>
       </div>
       <nav class="nav-links">
-        <a href="#pain-points">痛點與策略</a>
-        <a href="#architecture">四層核心技術</a>
+        <a href="#pain-points">創作理念與痛點</a>
         <a href="#live-demo" class="nav-highlight">互動防詐演練</a>
+        <a href="#architecture">架構與程式設計</a>
+        <a href="#ai-collab">協作與 AI 開發</a>
         <a href="#roi-calc">財務 ROI 試算</a>
-        <a href="#roadmap">落地與產險合作</a>
+        <a href="#submission">短片與 5 件佐證</a>
       </nav>
     </div>
   </header>
@@ -28,15 +29,15 @@
   <section class="hero">
     <div class="container hero-grid">
       <div class="hero-content">
-        <div class="pill">參賽隊伍：詐不通 (No Fraud Pass)｜企業金融 × 智慧理財</div>
+        <div class="pill">參賽隊伍：詐不通 (No Fraud Pass)｜企業金融 × 智慧理財（競賽原型展示版）</div>
         <h2>基於聯邦學習與圖神經網路之<br /><span class="gold-text">企業供應鏈與熟齡聯防防詐系統</span></h2>
         <p class="hero-desc">
-          守護中小企業營運金流、捍衛銀髮高資產安全。打破資料孤島與靜態規則盲區，
+          源於團隊成員親身受詐的痛感啟發，致力守護中小企業營運金流與銀髮高資產安全。
           結合 <strong>150ms GNN 資金圖譜</strong>、<strong>資料不出行聯邦學習</strong> 與 <strong>非對稱資訊驗證</strong>，實現事前預警與事中精準阻斷。
         </p>
         <div class="hero-actions">
           <a href="#live-demo" class="btn btn-primary">立即體驗 AI 防詐控制台</a>
-          <a href="#architecture" class="btn btn-outline">檢視技術架構</a>
+          <a href="#submission" class="btn btn-outline">檢視競賽短片與 5 件佐證</a>
         </div>
       </div>
 
@@ -44,15 +45,15 @@
       <div class="kpi-panel">
         <div class="kpi-card">
           <span class="kpi-num">-45%</span>
-          <span class="kpi-label">涉詐警示帳戶率</span>
+          <span class="kpi-label">預估涉詐警示帳戶率</span>
         </div>
         <div class="kpi-card">
           <span class="kpi-num">-35%</span>
-          <span class="kpi-label">AML 與風控誤報率</span>
+          <span class="kpi-label">預估 AML 與風控誤報率</span>
         </div>
         <div class="kpi-card">
           <span class="kpi-num">-50%</span>
-          <span class="kpi-label">行員人工覆核工時</span>
+          <span class="kpi-label">預估行員人工覆核工時</span>
         </div>
         <div class="kpi-card">
           <span class="kpi-num">3,500萬+</span>
@@ -62,12 +63,13 @@
     </div>
   </section>
 
-  <!-- 痛點與雙軌客群 -->
+  <!-- 01 創作理念與三大痛點 -->
   <section id="pain-points" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">01 / 痛點洞察與雙軌守護</span>
+        <span class="section-tag">01 / 創作理念與雙軌守護場景</span>
         <h3>直擊三大傳統風控盲區，精準覆蓋 B2B 與 B2C 場景</h3>
+        <p>從團隊真實受詐經驗出發，將被動事後通報升級為主動即時聯防</p>
       </div>
 
       <div class="grid-3">
@@ -93,68 +95,19 @@
     </div>
   </section>
 
-  <!-- 四層核心架構 -->
-  <section id="architecture" class="section section-alt">
+  <!-- 02 成果與功能說明：互動防詐演練 Demo -->
+  <section id="live-demo" class="section section-alt">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">02 / 核心技術架構</span>
-        <h3>貫穿「前中末端」四層防禦全景與冷啟動雙軌備援</h3>
-      </div>
-
-      <div class="arch-grid">
-        <div class="arch-step">
-          <span class="step-badge">Layer 1 隱私層</span>
-          <h4>聯邦學習 (FL) + 冷啟動雙軌</h4>
-          <ul>
-            <li><strong>資料不出行：</strong>嚴守個資法，僅上傳差分隱私 (DP) 高斯雜訊加密梯度。</li>
-            <li><strong>冷啟動獨立備援：</strong>初期以行內歷史與 165 情資預訓練，單行即維持 <strong>85%+</strong> 防護力。</li>
-            <li><strong>跨行增益模組：</strong>同業加入後推升至 <strong>95%+</strong> 聯防能力。</li>
-          </ul>
-        </div>
-        <div class="arch-step">
-          <span class="step-badge">Layer 2 運算層</span>
-          <h4>GNN 動態資金圖譜 (&lt;150ms)</h4>
-          <ul>
-            <li><strong>高維異質圖：</strong>整合企業、供應商、IP 與設備 ID，透視 A→B→C→D 洗錢拓撲。</li>
-            <li><strong>GraphSAGE + GAT：</strong>歸納式學習新節點並動態分配異常邊緣注意力權重。</li>
-            <li><strong>TensorRT 加速：</strong>單筆子圖推論壓在 150 毫秒內。</li>
-          </ul>
-        </div>
-        <div class="arch-step">
-          <span class="step-badge">Layer 3 智慧層</span>
-          <h4>RAG 關懷與非對稱驗證</h4>
-          <ul>
-            <li><strong>500-token 金融分塊：</strong>每日自動同步 165 判例並經法遵簽核上線。</li>
-            <li><strong>Fact Checker 護欄：</strong>雙向過濾杜絕 AI 幻覺與越權承諾。</li>
-            <li><strong>非對稱資訊驗證：</strong>生成 3 個錯誤親戚名 +「以上皆非」，勾錯即亮紅燈。</li>
-          </ul>
-        </div>
-        <div class="arch-step">
-          <span class="step-badge">Layer 4 處置層</span>
-          <h4>人機協同與彈性緩衝</h4>
-          <ul>
-            <li><strong>紅黃綠視覺圖譜：</strong>節省行員 80% 人工翻找流水時間，堅持零信任最終人工把關。</li>
-            <li><strong>尖峰 I/O 緩衝：</strong>Auto-scaling 與 Message Queue 應對 15:30 結帳尖峰。</li>
-            <li><strong>雙憑證與專線救濟：</strong>雙主管憑證解鎖或 24H 視訊特許 OTP。</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 互動防詐演練 Demo -->
-  <section id="live-demo" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">03 / 現場即時互動模擬器</span>
+        <span class="section-tag">02 / 成果與功能說明（互動原型控制台）</span>
         <h3>企銀安芯守護者 — 人機協同風控控制台</h3>
-        <p>點擊下方情境按鈕，親自體驗 GNN 風險評估、熟齡非對稱驗證與 165 白名單申訴還原流程</p>
+        <p>本區為前端（Frontend，指瀏覽器直接操作的互動畫面）模擬演練，點擊下方分頁即可體驗三大核心防詐機制</p>
       </div>
 
       <div class="demo-tabs">
-        <button class="tab-btn active" onclick="switchTab('tab-bcc')">情境一：企業 BCC 供應鏈劫持</button>
-        <button class="tab-btn" onclick="switchTab('tab-elder')">情境二：熟齡非對稱資訊驗證</button>
-        <button class="tab-btn" onclick="switchTab('tab-whitelist')">情境三：165 爭議帳戶白名單還原</button>
+        <button class="tab-btn active" onclick="switchTab(event, 'tab-bcc')">情境一：企業 BCC 供應鏈劫持</button>
+        <button class="tab-btn" onclick="switchTab(event, 'tab-elder')">情境二：熟齡非對稱資訊驗證</button>
+        <button class="tab-btn" onclick="switchTab(event, 'tab-whitelist')">情境三：165 爭議帳戶白名單還原</button>
       </div>
 
       <!-- Tab 1: BCC 企業供應鏈劫持 -->
@@ -177,7 +130,7 @@
             <button class="btn btn-primary full-width" onclick="runBccSimulation()">執行 GNN 即時圖譜掃描</button>
           </div>
           <div class="demo-result" id="bcc-result">
-            <div class="placeholder-text">請點擊左側「執行 GNN 即時圖譜掃描」檢視即時分析結果...</div>
+            <div class="placeholder-text">請點擊左側「執行 GNN 即時圖譜掃描」檢視即時風險判定結果...</div>
           </div>
         </div>
       </div>
@@ -211,18 +164,127 @@
             <button class="btn btn-primary full-width" onclick="runWhitelistAppeal()">提交法遵快速審核與一鍵還原</button>
           </div>
           <div class="demo-result" id="wl-result">
-            <div class="placeholder-text">輸入合法合約憑證並提交，即可解除一般民事商業糾紛之誤列警示...</div>
+            <div class="placeholder-text">輸入合法合約憑證並提交，即可模擬解除一般民事商業糾紛之誤列警示...</div>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- 財務 ROI 與保守 18 月損益平衡試算 -->
-  <section id="roi-calc" class="section section-alt">
+  <!-- 03 系統架構與程式設計說明（含專有名詞白話解說） -->
+  <section id="architecture" class="section">
     <div class="container">
       <div class="section-header">
-        <span class="section-tag">04 / 精算財務效益模型</span>
+        <span class="section-tag">03 / 系統架構與程式設計說明</span>
+        <h3>四層防禦全景與核心設計邏輯（附專有名詞白話解析）</h3>
+        <p>兼顧隱私合規、低延遲圖譜運算、防幻覺關懷與人機協同把關</p>
+      </div>
+
+      <div class="arch-grid">
+        <div class="arch-step">
+          <span class="step-badge">Layer 1 隱私層｜資料不出行</span>
+          <h4>聯邦學習 (FL) + 冷啟動雙軌備援</h4>
+          <ul>
+            <li><strong>白話解說：</strong>聯邦學習就像「資料不出門，只交換學習心得」，客戶個資留在銀行本地端，只上傳加密後的模型參數。</li>
+            <li><strong>冷啟動獨立備援：</strong>初期以行內歷史與 165 情資預訓練，單行即維持 <strong>85%+</strong> 防護力；跨行加入後推升至 <strong>95%+</strong>。</li>
+          </ul>
+        </div>
+        <div class="arch-step">
+          <span class="step-badge">Layer 2 運算層｜&lt;150ms 推論</span>
+          <h4>GNN 動態資金圖譜 (GraphSAGE + GAT)</h4>
+          <ul>
+            <li><strong>白話解說：</strong>圖神經網路（GNN）把帳戶、企業、IP 畫成「關係網」，不只看單筆轉帳，還能透視 A→B→C→D 多層洗錢路徑。</li>
+            <li><strong>技術設計：</strong>GraphSAGE 負責辨識新加入的企業節點，GAT 負責把注意力集中在異常轉帳邊緣。</li>
+          </ul>
+        </div>
+        <div class="arch-step">
+          <span class="step-badge">Layer 3 智慧層｜防 AI 幻覺</span>
+          <h4>RAG 關懷與非對稱資訊驗證</h4>
+          <ul>
+            <li><strong>白話解說：</strong>RAG（檢索增強生成）讓 AI 講話前先翻閱「165 判例與內部規範」找依據，搭配 Fact Checker 護欄避免 AI 亂編承諾。</li>
+            <li><strong>非對稱驗證：</strong>針對「匯給親戚」話術，系統列出 3 個錯誤親戚名與「以上皆非」，勾錯即亮紅燈轉真人。</li>
+          </ul>
+        </div>
+        <div class="arch-step">
+          <span class="step-badge">Layer 4 處置層｜零信任人工把關</span>
+          <h4>人機協同控制台與彈性緩衝</h4>
+          <ul>
+            <li><strong>白話解說：</strong>MQ（訊息佇列）就像銀行櫃檯的「抽號碼牌緩衝區」，在月底 15:30 結帳尖峰時排隊處理大流量不當機。</li>
+            <li><strong>雙憑證與申訴：</strong>高風險企業匯款需雙主管憑證（或 24H 視訊特許 OTP），誤列警示可憑合法合約一鍵申訴還原。</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- 核心邏輯設計展示卡（可切換檢視白話邏輯與程式碼） -->
+      <div class="logic-card">
+        <div class="logic-header">
+          <div>
+            <span class="step-badge">核心演算法設計理念展示</span>
+            <h4>非對稱資訊驗證與風險分級邏輯（如何抓出避重就輕）</h4>
+          </div>
+          <button class="btn btn-outline-dark" onclick="toggleCodeView()">切換檢視：白話流程圖 / 核心程式碼片段</button>
+        </div>
+
+        <div id="logic-plain" class="logic-body">
+          <div class="flow-steps">
+            <div class="flow-node"><strong>步驟 1：情境偵測</strong><br />熟齡客戶大額匯款，且口頭理由為「匯給親戚」</div>
+            <div class="flow-arrow">➔</div>
+            <div class="flow-node"><strong>步驟 2：動態出題</strong><br />系統生成 3 個錯誤親戚姓名 ＋ 1 個「以上皆非」</div>
+            <div class="flow-arrow">➔</div>
+            <div class="flow-node"><strong>步驟 3：防呆判定</strong><br />若客戶為求快隨意勾選假名字 ➔ <strong>立即亮紅燈轉接真人行員</strong></div>
+          </div>
+        </div>
+
+        <pre id="logic-code" class="code-block" style="display:none;"><code>// 核心邏輯：非對稱資訊驗證判定（節錄自 app.js）
+function checkAsymmetricChoice(choice, isValid) {
+  // 若客戶未選擇正確選項（「以上皆非」），代表可能受詐騙話術遙控而隨意勾選
+  if (!isValid) {
+    return {
+      riskLevel: "RED",
+      action: "ESCALATE_TO_HUMAN_AGENT", // 立即鎖定並強制轉接真人行員關懷
+      reason: `客戶勾選錯誤親戚干擾項（${choice}），疑似避重就輕`
+    };
+  }
+  return { riskLevel: "PASS", action: "CONTINUE_60S_COOLING_OFF" };
+}</code></pre>
+      </div>
+    </div>
+  </section>
+
+  <!-- 04 協作工具與 AI 融入開發流程（Coding101 重點） -->
+  <section id="ai-collab" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">04 / 軟體協作與 AI 融入開發治理</span>
+        <h3>團隊如何運用 GitHub 與 AI 工具協作，並進行人工驗證</h3>
+        <p>AI 作為加速雛形開發的助手，所有輸出皆經過團隊對照競賽規則與防詐邏輯逐項審查修改</p>
+      </div>
+
+      <div class="grid-3">
+        <div class="card">
+          <span class="phase-tag">協作工具與敏捷迭代</span>
+          <h4>GitHub 版本控管與模組拆分</h4>
+          <p>使用 GitHub 建立公開儲存庫（<code>ZJL042916/tbb-anxin-guardian</code>）並透過 GitHub Pages 自動部署。將網站拆分為結構（HTML）、樣式（CSS）與互動邏輯（JS）三大模組，方便團隊分工檢視與修改。</p>
+        </div>
+        <div class="card">
+          <span class="phase-tag">AI 工具與使用階段</span>
+          <h4>從簡報架構轉化為互動原型</h4>
+          <p>在系統規劃與前端開發階段，運用生成式 AI 協助將 20 頁決賽簡報中的風控邏輯轉化為網頁互動模擬器與 ROI 試算公式，並請 AI 為技術專有名詞撰寫白話解說，降低非程式背景成員的理解門檻。</p>
+        </div>
+        <div class="card">
+          <span class="phase-tag">人工檢視、驗證與修改</span>
+          <h4>嚴格防呆與內容一致性審查</h4>
+          <p>團隊針對 AI 產出的每一版程式碼進行人工實測：例如修正分頁切換事件相容性、確認「勾選錯誤親戚名必亮紅燈」邏輯無誤，並明確標示為「原型模擬展示」，確保與實際開發進度完全一致。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 05 財務 ROI 與保守 18 月損益平衡試算 -->
+  <section id="roi-calc" class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">05 / 精算財務效益與落地藍圖</span>
         <h3>年化省下 30,000 人時，保守情境 18 個月內達成損益平衡</h3>
       </div>
 
@@ -262,18 +324,8 @@
           </div>
         </div>
       </div>
-    </div>
-  </section>
 
-  <!-- 三階段落地與產險合作 -->
-  <section id="roadmap" class="section">
-    <div class="container">
-      <div class="section-header">
-        <span class="section-tag">05 / 商業落地與跨業生態</span>
-        <h3>三階段務實推進，攜手產險公司與 30 家種子企業共創雙贏</h3>
-      </div>
-
-      <div class="grid-3">
+      <div class="grid-3" style="margin-top:28px;">
         <div class="card">
           <span class="phase-tag">M1 - M6｜PoC 驗證與產險合作</span>
           <h4>30 家種子企業試點</h4>
@@ -293,15 +345,86 @@
     </div>
   </section>
 
+  <!-- 06 競賽繳件與補充佐證資料專區（1-3分鐘短片 + 至多5件佐證） -->
+  <section id="submission" class="section section-alt">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">06 / Coding101 競賽繳件與佐證專區</span>
+        <h3>作品介紹短片腳本與 5 件團隊投入佐證清單</h3>
+        <p>完整對應 DEMOX 上傳規範（1–3 分鐘介紹短片＋至多 5 件團隊自身投入與成長資料）</p>
+      </div>
+
+      <div class="submission-grid">
+        <!-- 左側：1-3分鐘作品介紹短片腳本 -->
+        <div class="card">
+          <span class="phase-tag">作品介紹短片規劃（建議片長 2 分 20 秒）</span>
+          <h4>1–3 分鐘影片分段腳本大綱</h4>
+          <ul class="script-list">
+            <li><strong>0:00–0:25｜破題與痛點：</strong>展示網站首頁與三大盲區，說明團隊受詐啟發與守護企業、熟齡族初衷。</li>
+            <li><strong>0:25–1:20｜互動功能實測：</strong>操作控制台演練 BCC 帳號變更攔截、熟齡勾錯名字亮紅燈、165 白名單還原。</li>
+            <li><strong>1:20–1:50｜架構與 AI 協作：</strong>說明四層架構、GitHub 部署與團隊如何人工審查驗證 AI 產出。</li>
+            <li><strong>1:50–2:20｜效益與願景：</strong>拖曳 ROI 試算滑桿展示保守 18 個月損益平衡與產險跨業合作藍圖。</li>
+          </ul>
+          <div class="video-placeholder">
+            🎬 短片連結預留位（錄製完成後可將 YouTube / Google Drive 網址填入此處）
+          </div>
+        </div>
+
+        <!-- 右側：放滿 5 件補充佐證資料 -->
+        <div class="card">
+          <span class="phase-tag">其他有助於評估「自身投入與成長」之資料（5 / 5 件滿額規劃）</span>
+          <h4>團隊補充佐證資料檢核清單</h4>
+          <div class="evidence-list">
+            <div class="evidence-item">
+              <div>
+                <strong>佐證 1｜AI 協作對話與 Prompt 紀錄網址</strong>
+                <p>記錄團隊如何從簡報需求出發、逐步引導 AI 產出程式碼與白話解說之完整歷程。</p>
+              </div>
+              <span class="badge-ready">已對應網站</span>
+            </div>
+            <div class="evidence-item">
+              <div>
+                <strong>佐證 2｜GitHub 程式碼儲存庫與部署歷程</strong>
+                <p>公開網址：<code>github.com/ZJL042916/tbb-anxin-guardian</code>（含版本提交紀錄）。</p>
+              </div>
+              <a href="https://github.com/ZJL042916/tbb-anxin-guardian" target="_blank" class="badge-link">開啟連結 ↗</a>
+            </div>
+            <div class="evidence-item">
+              <div>
+                <strong>佐證 3｜團隊會議討論紀錄與分工摘要</strong>
+                <p>記錄成員對防詐情境、非對稱驗證選項設計及頁面改版決策之討論過程。</p>
+              </div>
+              <span class="badge-pending">待補檔案連結</span>
+            </div>
+            <div class="evidence-item">
+              <div>
+                <strong>佐證 4｜互動功能實測與除錯驗證紀錄</strong>
+                <p>團隊實際點擊網站測試各情境按鈕、檢查紅黃綠燈號與試算數值正確性之截圖紀錄。</p>
+              </div>
+              <span class="badge-pending">待補測試截圖</span>
+            </div>
+            <div class="evidence-item">
+              <div>
+                <strong>佐證 5｜企劃書與決賽簡報演進對照說明</strong>
+                <p>呈現從初賽 2 頁架構深化至決賽微調版（冷啟動備援、產險合作）之迭代脈絡。</p>
+              </div>
+              <span class="badge-ready">已融入網站</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Footer -->
   <footer class="footer">
     <div class="container footer-inner">
       <div>
         <strong>企銀安芯守護者 — 守護企業金流、捍衛銀髮資產</strong>
-        <p>臺灣企銀 AI 金融科技創新競賽提案｜參賽團隊：詐不通 (No Fraud Pass)</p>
+        <p>臺灣企銀 AI 金融科技創新競賽 × Coding101 參賽作品｜隊伍：詐不通 (No Fraud Pass)</p>
       </div>
       <div class="footer-note">
-        本網站為競賽提案之互動式系統原型展示（涵蓋 FL 冷啟動備援、GNN 圖譜、非對稱驗證與 165 白名單機制）
+        聲明：本網站為競賽提案之互動式前端原型展示，模擬數據與情景係依據競賽企劃書設計。
       </div>
     </div>
   </footer>
