@@ -1,10 +1,22 @@
-// 切換互動演練分頁
-function switchTab(tabId) {
+// 切換互動演練分頁（修正事件參數相容性）
+function switchTab(e, tabId) {
   document.querySelectorAll(".demo-box").forEach((el) => el.classList.remove("active"));
   document.querySelectorAll(".tab-btn").forEach((el) => el.classList.remove("active"));
 
   document.getElementById(tabId).classList.add("active");
-  event.target.classList.add("active");
+  if (e && e.currentTarget) {
+    e.currentTarget.classList.add("active");
+  }
+}
+
+// 切換架構區「白話流程圖 / 程式碼片段」顯示
+function toggleCodeView() {
+  const plainEl = document.getElementById("logic-plain");
+  const codeEl = document.getElementById("logic-code");
+  const isShowingCode = codeEl.style.display === "block";
+
+  codeEl.style.display = isShowingCode ? "none" : "block";
+  plainEl.style.display = isShowingCode ? "block" : "none";
 }
 
 // 情境一：企業 BCC 供應鏈劫持模擬
@@ -12,7 +24,7 @@ function runBccSimulation() {
   const amount = Number(document.getElementById("bcc-amount").value || 0);
   const status = document.getElementById("bcc-status").value;
   const resultEl = document.getElementById("bcc-result");
-  const latency = (Math.random() * 45 + 95).toFixed(1); // 模擬 <150ms TensorRT 推論
+  const latency = (Math.random() * 45 + 95).toFixed(1); // 模擬 <150ms 推論
 
   if (status === "changed") {
     resultEl.innerHTML = `
@@ -119,7 +131,7 @@ function updateRoi() {
   const legalSave = Math.round(1200 * ratio);
   const totalBenefit = laborSave + legalSave;
   const hours = Math.round(30000 * ratio).toLocaleString();
-  const annualOpsCost = 900; // 年化維運成本 800~1,000 萬取中位數 900 萬
+  const annualOpsCost = 900;
   const netAnnual = totalBenefit - annualOpsCost;
 
   const labelEl = document.getElementById("scenario-label");
